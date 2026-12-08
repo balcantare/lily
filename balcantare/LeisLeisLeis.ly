@@ -4,7 +4,7 @@ sheetComposer = "Beate Tarrach, Reinhard Simmgen"
 #(define book-staff-size 16)
 \include "../include/book.ily"
 
-transto = e
+transto = d
 
 leftbrace = \markup {
   \override #'(font-encoding . fetaBraces)
